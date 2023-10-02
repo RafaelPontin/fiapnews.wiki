@@ -1,15 +1,10 @@
-
-# Introdução
-O objetivo deste documento é definir os requisitos e critérios de aceitação para o desenvolvimento de um portal de notícias usando a plataforma .NET. Este portal permitirá a publicação, edição e visualização de notícias de várias categorias.
-
-![image](https://github.com/RafaelPontin/fiapnews/assets/16031920/c8397875-4a08-4931-a5d4-75ef36a22e7a)
-
-
 # Levantamento de Requisitos para o Portal de Notícias
 
 ## Introdução
 
 O objetivo deste documento é definir os requisitos e critérios de aceitação para o desenvolvimento de um portal de notícias usando a plataforma .NET. Este portal permitirá a publicação, edição e visualização de notícias de várias categorias, além de oferecer opções de assinatura com planos básicos e premium.
+
+![image](https://github.com/RafaelPontin/fiapnews/assets/16031920/c8397875-4a08-4931-a5d4-75ef36a22e7a)
 
 ## Requisitos Funcionais
 
