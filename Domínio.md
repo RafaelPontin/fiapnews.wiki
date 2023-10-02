@@ -79,12 +79,8 @@ Os seguintes critérios devem ser atendidos para considerar o portal de notícia
 
 9. O compartilhamento de notícias em mídias sociais funciona conforme o esperado.
 
-10. O portal é responsivo e funciona bem em dispositivos móveis e desktop.
+10. As medidas de segurança estão implementadas e eficazes.
 
-11. As medidas de segurança estão implementadas e eficazes.
+11. O portal é capaz de lidar com um aumento no tráfego.
 
-12. O portal é capaz de lidar com um aumento no tráfego.
-
-13. O sistema é escalável para adicionar mais notícias, usuários, assinaturas e anúncios.
-
-Certifique-se de discutir e revisar esses requisitos com a equipe de desenvolvimento para garantir que todos estejam alinhados com as expectativas do projeto.
+12. O sistema é escalável para adicionar mais notícias, usuários, assinaturas e anúncios.
