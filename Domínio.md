@@ -6,23 +6,25 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
 
 ![image](https://github.com/RafaelPontin/fiapnews/assets/16031920/c8397875-4a08-4931-a5d4-75ef36a22e7a)
 
-## Requisitos Funcionais
+## Requisitos Notícias
 
-1. **Gerenciamento de Usuários**
+1. **Categorias de Notícias**
+   - As notícias devem ser categorizadas por assunto (por exemplo, política, esportes, tecnologia, entretenimento).
+   - Os administradores podem adicionar, editar e excluir categorias.
+
+2. **Gerenciamento de Notícias**
+   - Os autores podem criar, editar e excluir notícias.
+   - Cada notícia deve ter os seguintes campos: título, subtítulo, conteúdo, lead, imagens, autor, categoria, data e hora de criação, notícias relacionadas, tags e região associada.
+   - Os usuários podem visualizar as notícias por categoria e data de publicação.
+
+## Requisitos Usuário
+
+3. **Gerenciamento de Usuários**
    - Os usuários podem se cadastrar, fazer login e recuperar suas senhas.
    - Existem três tipos de usuários: administradores, autores e assinantes.
    - Os administradores têm acesso completo ao sistema.
    - Os autores podem criar e editar notícias.
    - Os assinantes podem comentar em notícias.
-
-2. **Categorias de Notícias**
-   - As notícias devem ser categorizadas por assunto (por exemplo, política, esportes, tecnologia, entretenimento).
-   - Os administradores podem adicionar, editar e excluir categorias.
-
-3. **Gerenciamento de Notícias**
-   - Os autores podem criar, editar e excluir notícias.
-   - Cada notícia deve ter os seguintes campos: título, subtítulo, conteúdo, lead, imagens, autor, categoria, data e hora de criação, notícias relacionadas, tags e região associada.
-   - Os usuários podem visualizar as notícias por categoria e data de publicação.
 
 4. **Comentários**
    - Os assinantes podem comentar em notícias.
