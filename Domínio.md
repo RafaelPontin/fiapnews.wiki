@@ -51,11 +51,6 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
 8. **Autores**
    - Os autores têm um perfil que inclui informações como nome, redes sociais, descrição, e-mail e foto.
 
-## Requisitos de Anúncios
-
-9. **Anúncios**
-    - Os administradores podem gerenciar anúncios que incluem nome do produto, imagem, descrição, link, data de início e data de término da validade.
-
 ## Critérios de Aceitação
 
 Os seguintes critérios devem ser atendidos para considerar o portal de notícias como completo:
