@@ -25,6 +25,7 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
 
 4. **Gerenciamento de Usuários**
    - Os usuários podem se cadastrar, fazer login e recuperar suas senhas.
+   - Os usuários podem alterar nome, e-mail, e foto.
    - Existem três tipos de usuários: administradores, autores e assinantes.
    - Os administradores têm acesso completo ao sistema.
    - Os autores podem criar e editar notícias.
