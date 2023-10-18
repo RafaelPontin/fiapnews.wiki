@@ -9,8 +9,8 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
 ## Requisitos Notícias
 
 1. **Categorias de Notícias**
-   - As notícias devem ser categorizadas por assunto (por exemplo, política, esportes, tecnologia, entretenimento).
-   - Os administradores podem adicionar, editar e excluir categorias.
+   - As notícias devem ser categorizadas por Categoria (por exemplo, política, esportes, tecnologia, entretenimento).
+   - Os administradores podem adicionar, editar e excluir categorias. 
 
 2. **Gerenciamento de Notícias**
    - Os autores podem criar, editar e excluir notícias.
