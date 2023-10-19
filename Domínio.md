@@ -16,7 +16,7 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
    - Os autores podem criar, editar e excluir notícias.
    - Cada notícia deve ter os seguintes campos obrigatórios: título, conteúdo, autor, categoria, data e hora de criação e região.
    - Além dos campo obrigatórios a notícia pode ter: subtítulo, lead, imagens, notícias relacionadas e tags.
-   - Os usuários podem visualizar as notícias por categoria e data de publicação.
+   - Os usuários podem visualizar as notícias por categoria.
 
 3. **Integração de Mídia Social**
    - Permitir compartilhamento de notícias em plataformas de mídia social, como Facebook e Twitter.
