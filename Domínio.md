@@ -26,8 +26,7 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
    - Existem três tipos de usuários: administradores, autores e assinantes.
    - Os administradores têm acesso completo ao sistema.
    - Os autores podem criar e editar notícias.
-   - Existem dois tipos de assinante (pago e gratuito)
-   - Os assinantes pagos podem comentar em notícias.
+   - Existem dois tipos de assinantes (pago e gratuito)
 
 
 5. **Comentários**
