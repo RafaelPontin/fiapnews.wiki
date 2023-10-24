@@ -18,21 +18,20 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
    - Além dos campo obrigatórios a notícia pode ter: subtítulo, lead, imagens, notícias relacionadas e tags.
    - Os usuários podem visualizar as notícias por categoria.
 
-3. **Integração de Mídia Social**
-   - Permitir compartilhamento de notícias em plataformas de mídia social, como Facebook e Twitter.
-
 ## Requisitos Usuário
 
 4. **Gerenciamento de Usuários**
-   - Os usuários podem se cadastrar, fazer login e recuperar suas senhas.
+   - Os usuários podem se cadastrar, fazer login e alterar senhas.
    - Os usuários podem alterar nome, e-mail, e foto.
    - Existem três tipos de usuários: administradores, autores e assinantes.
    - Os administradores têm acesso completo ao sistema.
    - Os autores podem criar e editar notícias.
-   - Os assinantes podem comentar em notícias.
+   - Existem dois tipos de assinante (pago e gratuito)
+   - Os assinantes pagos podem comentar em notícias.
+
 
 5. **Comentários**
-   - Os assinantes podem comentar em notícias.
+   - Os assinantes pagos podem comentar em notícias.
    - Os comentários podem ser moderados pelos administradores antes da publicação.
 
 6. **Pesquisa**
