@@ -36,7 +36,7 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
 
 ## Requisitos de Assinatura
 
-7. **Gerenciamento de Assinaturas**
+6. **Gerenciamento de Assinaturas**
    - Os assinantes têm um perfil que inclui informações como nome, foto, e-mail e cidade.
    - Os assinantes podem escolher entre uma assinatura básica ou premium.
    - Os assinantes podem optar por um plano de assinatura mensal, semestral ou anual.
@@ -44,7 +44,7 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
 
 ## Requisitos de Autor
 
-8. **Autores**
+7. **Autores**
    - Os autores têm um perfil que inclui informações como nome, redes sociais, descrição, e-mail e foto.
 
 ## Critérios de Aceitação
