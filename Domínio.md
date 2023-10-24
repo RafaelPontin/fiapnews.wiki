@@ -33,8 +33,6 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
    - Os assinantes pagos podem comentar em notícias.
    - Os comentários podem ser moderados pelos administradores antes da publicação.
 
-6. **Pesquisa**
-   - Os usuários podem pesquisar notícias por palavras-chave, categorias e datas.
 
 ## Requisitos de Assinatura
 
