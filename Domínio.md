@@ -37,9 +37,8 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
 ## Requisitos de Assinatura
 
 6. **Gerenciamento de Assinaturas**
-   - Os assinantes têm um perfil que inclui informações como nome, foto, e-mail e cidade.
-   - Os assinantes podem escolher entre uma assinatura básica ou premium.
-   - Os assinantes podem optar por um plano de assinatura mensal, semestral ou anual.
+   - Os assinantes têm um perfil que inclui informações como nome, foto e e-mail.
+   - Os assinantes podem escolher entre uma assinatura Básica ou Pago.
    - Cada plano de assinatura deve ter um preço associado.
 
 ## Requisitos de Autor
