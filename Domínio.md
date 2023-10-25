@@ -38,7 +38,7 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
 
 6. **Gerenciamento de Assinaturas**
    - Os assinantes têm um perfil que inclui informações como nome, foto e e-mail.
-   - Os assinantes podem escolher entre uma assinatura Básica ou Pago.
+   - Os assinantes podem escolher entre uma assinatura Básica(gratuito) ou Pago.
    - Cada plano de assinatura deve ter um preço associado.
 
 ## Requisitos de Autor
