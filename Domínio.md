@@ -62,10 +62,6 @@ Os seguintes critérios devem ser atendidos para considerar o portal de notícia
 
 6. Os administradores podem moderar comentários.
 
-8. A funcionalidade de pesquisa retorna resultados relevantes.
-
-9. O compartilhamento de notícias em mídias sociais funciona conforme o esperado.
-
 10. As medidas de segurança estão implementadas e eficazes.
 
 11. O portal é capaz de lidar com um aumento no tráfego.
