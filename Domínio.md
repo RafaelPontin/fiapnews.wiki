@@ -50,19 +50,17 @@ O objetivo deste documento é definir os requisitos e critérios de aceitação 
 
 Os seguintes critérios devem ser atendidos para considerar o portal de notícias como completo:
 
-1. Os usuários podem se cadastrar, fazer login e recuperar suas senhas com sucesso.
+1. Os usuários podem se cadastrar, fazer login e alterar senha.
 
 2. Os administradores podem adicionar, editar e excluir categorias.
 
 3. Os autores podem criar, editar e excluir notícias com sucesso.
 
-4. Os assinantes podem escolher entre uma assinatura básica ou premium.
+4. Os assinantes podem escolher entre uma assinatura Gratuita ou Pago.
 
-5. Os assinantes podem optar por um plano de assinatura mensal, semestral ou anual.
+5. Os assinantes, administradores e autores podem comentar em notícias.
 
-6. O preço correto é aplicado de acordo com o plano de assinatura selecionado.
-
-7. Os assinantes podem comentar em notícias, e os comentários podem ser moderados.
+6. Os administradores podem moderar comentários.
 
 8. A funcionalidade de pesquisa retorna resultados relevantes.
 
