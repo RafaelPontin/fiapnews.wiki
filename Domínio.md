@@ -62,8 +62,4 @@ Os seguintes critérios devem ser atendidos para considerar o portal de notícia
 
 6. Os administradores podem moderar comentários.
 
-10. As medidas de segurança estão implementadas e eficazes.
-
-11. O portal é capaz de lidar com um aumento no tráfego.
-
-12. O sistema é escalável para adicionar mais notícias, usuários, assinaturas e anúncios.
+7. As medidas de segurança estão implementadas e eficazes.
